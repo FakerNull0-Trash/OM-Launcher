@@ -1,3 +1,5 @@
-\version /108~
+\version /108~ (28 november)
 
--hander is now stupid cat
+-testing launcher
+-some fixes
+-new ui for all survivors
