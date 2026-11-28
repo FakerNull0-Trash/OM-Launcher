@@ -1,5 +1,4 @@
 \version /108~ (28 november)
 
 -testing launcher
--some fixes
--new ui for all survivors
+-meow
