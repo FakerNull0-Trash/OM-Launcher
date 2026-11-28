@@ -1,5 +1,4 @@
-\version /108~ (28 november - alpha):
+\version /108~ (28 november - alpha - hotfix):
 
--testing launcher
--some fix
--other misc shit
+-experiment with damage by exe
+-fix time showing in ycr
